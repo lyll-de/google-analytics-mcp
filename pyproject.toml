@@ -48,6 +48,10 @@ google-analytics-mcp = "analytics_mcp.server:run_server"
 [project.optional-dependencies]
 dev = ["black", "nox >=2026.2.9, <2027"]
 
+[tool.setuptools.packages.find]
+include = ["analytics_mcp*"]
+exclude = ["tests*", "docker*", "secrets*"]
+
 [build-system]
 requires = ["setuptools>=82.0.0", "wheel"]
 build-backend = "setuptools.build_meta"
